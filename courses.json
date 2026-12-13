@@ -1,39 +1,39 @@
 {
   "tools": [
     {
-      "name": "LinsCam AI",
+      "name": "Scan & Explain",
       "desc": "AI-powered image understanding app, officially available on Google Play.",
       "icon": "https://i.ibb.co/zhkHx2yT/linscam.png",
       "link": "https://play.google.com/store/apps/details?id=com.LinsCam.io",
       "badge": "🚀 FROM LINS IO"
     },
     {
-      "name": "Gemini 4 Argon",
-      "desc": "Google's latest flagship AI model for advanced reasoning, coding, research and complex tasks.",
-      "icon": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=256",
-      "link": "https://gemini.google.com/",
-      "badge": "🔥 NEW MODEL"
+      "name": "Emergent",
+      "desc": "Full-stack vibe coding platform where AI agents design, build, and deploy complete apps from a prompt.",
+      "icon": "https://www.google.com/s2/favicons?domain=emergent.sh&sz=256",
+      "link": "https://emergent.sh/",
+      "badge": "⚡ VIBE CODING"
     },
     {
-      "name": "Claude Haiku 5.5",
-      "desc": "Anthropic's fast and efficient AI model for coding, writing and everyday problem-solving.",
-      "icon": "https://www.google.com/s2/favicons?domain=claude.ai&sz=256",
-      "link": "https://claude.ai/",
-      "badge": "⚡ FAST AI"
+      "name": "Kiro AI",
+      "desc": "Spec-driven AI IDE that plans requirements, architecture, and tasks before writing production code.",
+      "icon": "https://www.google.com/s2/favicons?domain=kiro.dev&sz=256",
+      "link": "https://kiro.dev/",
+      "badge": "🧠 SPEC IDE"
     },
     {
-      "name": "Meta Muse Wonder",
-      "desc": "Meta's advanced AI models designed for agentic tasks, coding and complex workflows.",
-      "icon": "https://www.google.com/s2/favicons?domain=meta.ai&sz=256",
-      "link": "https://www.meta.ai/",
-      "badge": "🤖 AI AGENT"
+      "name": "Devin Apps",
+      "desc": "Autonomous AI engineering platform that builds and hosts custom business dashboards and internal tools.",
+      "icon": "https://www.google.com/s2/favicons?domain=devin.ai&sz=256",
+      "link": "https://devin.ai/",
+      "badge": "🤖 AUTONOMOUS"
     },
     {
-      "name": "DeepSeek V4.1 Flash",
-      "desc": "A recent DeepSeek model release for fast AI inference and efficient problem-solving.",
-      "icon": "https://www.google.com/s2/favicons?domain=deepseek.com&sz=256",
-      "link": "https://www.deepseek.com/",
-      "badge": "⚡ NEW MODEL"
+      "name": "HeyGen Avatar 6",
+      "desc": "Next-gen AI video avatar engine that understands scripts and adapts facial expressions and gestures naturally.",
+      "icon": "https://www.google.com/s2/favicons?domain=heygen.com&sz=256",
+      "link": "https://www.heygen.com/",
+      "badge": "🎬 AI VIDEO"
     }
   ]
 }
